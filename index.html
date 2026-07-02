@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #container{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background-color: blue;
+            height: 100vh;
+        }
+        button{
+            width: 115px;
+            height: 45px;
+            border-radius: 7px;
+            margin: 10px;
+        }
+        #eat{
+            background-color: green;
+            color:white
+        }
+        #play{
+            background-color: red;
+            color:white
+        }
+        #sleep{
+            background-color: orange;
+            color:white
+        }
+        /* img{
+            width: 500px;
+            height: 500px;
+            border-radius: 50%;
+        } */
+    </style>
+
+</head>
+<body>
+    <div id="container">
+        <img id="dog_image" src="https://media.tenor.com/bPHU4vgIlCsAAAAm/gog-the-alien-dog-gog-the-alien.webp" alt="">
+        <div>
+            <button id="eat" onclick="dogeat()">eat</button>
+            <button id="play" onclick="dogplay()">play</button>
+            <button id="sleep" onclick="dogsleep()">sleep</button>
+        </div>
+    </div>
+    <script>
+        function dogeat(){
+           let a = document.getElementById('dog_image')
+           a.src="https://media.tenor.com/RuUtE7zP7TwAAAAM/dog-broccoli.gif"
+            console.log('dog_eating')
+        }
+        function dogplay(){
+           let a = document.getElementById('dog_image')
+           a.src="https://media.tenor.com/SKzM3Ykw8QgAAAAM/dog-crocodile-toy.gif"
+            console.log('dog_playing')
+        }
+        function dogsleep(){
+           let a = document.getElementById('dog_image')
+           a.src="https://media.tenor.com/qkXpAOiqcZ4AAAAM/sleepy-sleepy-head.gif"
+            console.log('dog_sleeping')
+        }
+
+    </script>
+    
+   
+    
+</body>
+</html>
